@@ -1,0 +1,6 @@
+{
+  "name": "Agentic AI Logistics Optimizer",
+  "description": "Production-grade multi-agent logistics optimization dashboard with live route mapping, automated disruption handling, cost control analysis, and a complete system architecture document viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
